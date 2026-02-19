@@ -1,0 +1,522 @@
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+body {
+  display: grid;
+  grid-template-rows: 100px auto 200px;
+  grid-template-columns: 384px;
+  grid-template-areas:
+    "header header header header"
+    "aside main main main "
+    "footer footer footer footer";
+  padding: 20px;
+}
+header {
+  grid-area: header;
+}
+aside {
+  grid-area: aside;
+  margin-top: 40px;
+}
+.headerContainer > .part1 > img {
+  height: 100px;
+}
+.headerContainer {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  justify-content: space-around;
+}
+.headerContainer .part2 {
+  width: 39%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.headerContainer > .part3 > input {
+  background-color: orangered;
+  text-transform: uppercase;
+  color: white;
+  padding: 5px 30px;
+  border: none;
+  font-size: 13px;
+  border-radius: 5px;
+}
+.headerContainer > .part3 > input:active {
+  background-color: brown;
+}
+.headerContainer .part2 > select {
+  font-weight: 900;
+  border: none;
+  font-size: 13px;
+}
+.headerContainer > .part2 input {
+  border: none;
+  font-weight: 900;
+  background-color: white;
+}
+.asideContainer {
+  width: 100%;
+}
+.asideContainer > .part1 {
+  filter: drop-shadow(0px 0px 3px skyblue);
+  background-color: white;
+}
+.asideContainer ul {
+  list-style-type: none;
+}
+.asideContainer .part1 .firstLi {
+  background-color: orangered;
+  font-weight: 700;
+  color: white;
+}
+.asideContainer ul li {
+  font-weight: 300;
+  padding: 10px;
+}
+.asideContainer ul li:not(:first-child):hover {
+  background-color: #d3d3d3;
+  border-left: 2px solid red;
+}
+.asideContainer .part2 {
+  margin-top: 20px;
+  height: 450px;
+  width: 100%;
+  background-color: white;
+  filter: drop-shadow(0px 0px 4px skyblue);
+}
+.asideContainer .part2 .deal {
+  padding: 10px;
+  font-weight: 700;
+  background-color: orangered;
+  color: white;
+  margin: 0px;
+}
+.asideContainer .part2Con {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  height: 400px;
+}
+.asideContainer .part2 img {
+  height: 153px;
+  border-radius: 10px;
+}
+.asideContainer .sizes {
+  display: flex;
+  justify-content: space-between;
+  width: 40%;
+}
+.asideContainer .small,
+.medium,
+.large {
+  border: 2px solid black;
+  padding: 10px;
+  border-radius: 5px;
+  width: 40px;
+  text-align: center;
+}
+.asideContainer .small {
+  font-weight: 700;
+  background-color: orangered;
+  color: white;
+}
+.asideContainer .rs {
+  font-size: 50px;
+  font-weight: 600;
+}
+.asideContainer p {
+  text-align: center;
+}
+.asideContainer .part3 {
+  height: 600px;
+  background-color: yellow;
+  margin-top: 20px;
+  filter: drop-shadow(0px 0px 15px lightblue);
+  background-size: contain;
+  background-position: center center;
+ background-image: url(https://i.pinimg.com/564x/12/ac/60/12ac606896dfc98f4806b7acababed67.jpg);
+}
+main {
+  grid-area: main;
+  /* background-color: yellow; */
+  margin-left: 40px;
+  margin-top: 40px;
+}
+main .mainCon1 {
+  display: flex;
+  background-color: black;
+}
+
+main .part1{
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  align-items: flex-start;
+  justify-content: space-between;
+  color: white;
+}
+main .part1Heading {
+  text-transform: uppercase;
+  background-color: orange;
+  padding: 8px 10px;
+}
+main .special {
+  font-size: 80px;
+  font-weight: 700;
+}
+main .mainCon1 input {
+  font-size: 20px;
+  background-color: orangered;
+  color: white;
+  padding: 10px 30px;
+}
+main .mainCon2{
+  display: grid;
+  height: 300px;
+  margin-top: 20px;
+
+  grid-template-areas: 
+  "img1 img2"
+  "img1 img3";
+  gap:10px;
+  color: white;
+}
+main .img1{
+ grid-area: img1;
+ background-image:url(../Images/biriyani.jpg) ;
+ background-repeat: no-repeat;
+ background-size: cover;
+ background-position: center center;
+}
+main .img2{
+ grid-area: img2;
+ background-size: cover;
+ background-position: center;
+ background-image: url(https://i.pinimg.com/564x/a6/08/dc/a608dca35982e969d82c9fbde3ec52a7.jpg);
+}
+main .img3{
+  grid-area: img3;
+  background-image: url(../Images/leg-piece.jpg)
+}
+main .mainCon2 strong,
+p{
+  position: relative;
+  top: 10px;
+  left: 10px;
+}
+main .mainCon3 {
+  height: 300px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding: 20px;
+}
+.mainCon3 .heading {
+  background-color: orange;
+  width: fit-content;
+  margin: 0 auto;
+  text-align: center;
+  padding: 5px 20px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+main .mainCon3 .para {
+  font-size: 32px;
+  font-weight: 600;
+}
+main .mainCon3 .blankbox {
+  height: 10px;
+  background-color: black;
+  width: 100px;
+  border-radius: 10px;
+}
+main .mainCon3 .Content {
+  text-align: center;
+}
+
+main .iconCon{
+  display: flex;
+  width: 30%;
+  justify-content: space-evenly;
+}
+main .iconCon img{
+ height: 40px;
+}
+main .firstimg{
+  border-bottom: 5px solid  red;
+  padding-bottom: 10px;
+}
+main #firstimg{
+  height: 50px;
+}
+
+main .mainCon4 {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+
+main .mainCon4 img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  max-width: 300px;
+}
+
+main .mainCon4 .imgCon {
+  flex: 1 1 30%;
+  min-width: 250px;
+  text-align: center;
+}
+
+main .mainCon4 .displayInfo1{
+  text-align: center;
+}
+main .mainCon4 input{
+  height: 36px;
+  background-color: orange;
+  color: white;
+  padding: 10px 50px;
+  font-size: 13px;
+  border: none;
+  border-radius: 5px;
+}
+main .mainCon4 input :active{
+ background-color: orangered;
+}
+main .mainCon4 img{
+  filter: drop-shadow(0px 0px 15px black);
+}
+
+
+
+
+/* footer */
+footer {
+  margin-top: 20px;
+  grid-area: footer;
+  background-color:orange;
+}
+.footerContainer .part1 > img{
+    height: 100px;
+   margin-top: 30px;
+   padding-left: 20px;
+}
+.footerContainer .part1 h3{
+    color: white;
+    padding-left: 20px;
+    margin-top: 20px;
+}
+.footerContainer {
+    display: flex;
+    
+}
+.footerContainer .part2 {
+    margin-top: 30px;
+    padding-left: 380px;
+}
+.footerContainer .part2 li{
+    color:white ;
+    list-style-type: none;
+    padding: 2px;
+}
+.footerContainer .part3{
+    margin-top: 30px;
+    list-style-type: none;
+    padding-left: 360px;
+}
+.footerContainer .part3 li{
+  color: white;
+}
+.footerContainer .part3 .icon{
+ color: white;
+  width: 50%;
+  justify-content: space-evenly;
+ 
+}
+
+@media (max-width: 1199px) {
+
+  body {
+    grid-template-columns: 300px auto;
+  }
+
+  .headerContainer {
+    flex-wrap: wrap;
+  }
+
+  .headerContainer .part2 {
+    width: 60%;
+  }
+
+  .footerContainer .part2 {
+    padding-left: 150px;
+  }
+
+  .footerContainer .part3 {
+    padding-left: 150px;
+  }
+
+  .mainCon4 {
+    width: 100%;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 991px) {
+
+  body {
+    display: block;
+  }
+
+  header, aside, main, footer {
+    width: 100%;
+  }
+
+  aside {
+    margin-top: 20px;
+  }
+
+  main {
+    margin-left: 0;
+  }
+
+  .headerContainer {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .headerContainer .part2 {
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .mainCon1 {
+    flex-direction: column;
+  }
+
+  .mainCon2 {
+    grid-template-areas:
+      "img1"
+      "img2"
+      "img3";
+    height: auto;
+  }
+
+  .mainCon4 {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 30px;
+  }
+
+  .footerContainer {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .footerContainer .part2,
+  .footerContainer .part3 {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .headerContainer .part2 {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .main .special {
+    font-size: 40px;
+  }
+
+  .asideContainer .part2 {
+    height: auto;
+  }
+
+  .iconCon {
+    width: 100%;
+  }
+
+  .mainCon3 .para {
+    font-size: 22px;
+  }
+}
+
+@media (max-width: 575px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .headerContainer {
+    text-align: center;
+  }
+
+  .headerContainer > .part1 > img {
+    height: 70px;
+  }
+
+  .main .special {
+    font-size: 30px;
+  }
+
+  .asideContainer .rs {
+    font-size: 30px;
+  }
+
+  .mainCon4 img {
+    height: 250px;
+  }
+
+  .mainCon4 input {
+    padding: 8px 20px;
+  }
+
+  .footerContainer .part1 > img {
+    height: 70px;
+  }
+
+  .footerContainer h1 {
+    font-size: 18px;
+  }
+}
+
+
+@media (max-width: 992px) {
+  main .mainCon4 {
+    justify-content: center;
+  }
+
+  main .mainCon4 .imgCon {
+    flex: 1 1 45%;
+  }
+}
+
+@media (max-width: 576px) {
+  main .mainCon4 .imgCon {
+    flex: 1 1 100%;
+  }
+}
+
